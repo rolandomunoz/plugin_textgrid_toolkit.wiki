@@ -16,9 +16,15 @@ Finally, you will see that the TextGrid files will be saved in the same director
 ### 2. Clean
 The commands below this sub-menu are more focused in TextGrid uniformization.
 
-#### Check boundary aligments
+#### Detecting consistency in TextGrid organization
+
+#### Detecting and fixing boundary aligments
 
 This tool is designed to check if the (interval or point) boundaries in a tier also exist in other tiers of the same TextGrid. This problem is specially important when working with intervals from one tier that contain sub-intervals in another tier domain. To clarify this point, let's think about two tiers in the same TextGrid: word and phonemes... [Add picture]   
+
+#### Finding TextGrid files by their tier names
+
+#### Checking whitespaces
 
 #### 
 
