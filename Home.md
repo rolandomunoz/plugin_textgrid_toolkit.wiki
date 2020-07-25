@@ -7,11 +7,11 @@ The TGToolkit menu is composed of several commands. They are divided in four mai
 
 ### 1. Creating TextGrids from many audio files
 
-Usually, to create a TextGrid from a Sound object, we use [`Sound: To TextGrid...`](http://fonsg3.hum.uva.nl/praat/manual/Sound__To_TextGrid___.html) or [`Sound: To TextGrid (Silences)`...](https://www.fon.hum.uva.nl/praat/manual/Sound__To_TextGrid__silences____.html) This plug-in provides both commands in the `Praat > TGToolkit > Create` menu. When you click on any of them, the only difference is that the dialogue box will prompt you to input the directory where your files are located.
+Use the commands `Sound to TextGrid...` and `Sound to TextGrid (silences)...`, in the menu `Praat> Goodies > TGToolkit > Create`, to create TextGrid files from audios located in a folder. Both commands are similar to [`Sound: To TextGrid...`](http://fonsg3.hum.uva.nl/praat/manual/Sound__To_TextGrid___.html) and [`Sound: To TextGrid (Silences)`...](https://www.fon.hum.uva.nl/praat/manual/Sound__To_TextGrid__silences____.html). When you click on any of them, the only difference is that the dialogue box will prompt you to input the directory where your files are located.
 
-As in the image, fill the `Folder with Sound files` field. The `.` in the `Folder with TextGrid files` field means that the TextGrid files are located in the same directory as the sound files. You can also replace the dot `.` notation with the TexGrid folder directory. Set your TextGrid tiers and run the command.
+As in the image, fill the `Folder with Sound files` field. The `.` in the `Folder with TextGrid files` field means that the TextGrid files are located in the same directory as the audio files (you can also replace the dot `.` notation by copying the audio files directory). Set your TextGrid tiers and click on `Ok`.
 
-Finally, you will see that the TextGrid files will be saved in the same directory as the audio files. If a TextGrid already exists in the directory, the plug-in will skip this file, so there is no danger of losing your files!
+Finally, you will see that the TextGrid files will be saved in the same directory as the audio files. If a TextGrid already exists in the directory, the plug-in will skip this file, so the plug-in wont't overwrite your existing TextGrids!
 
 ### 2. Clean
 The commands below this sub-menu focused 
