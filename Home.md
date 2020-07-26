@@ -1,4 +1,4 @@
-# TGToolkit Tutorial
+# TgToolkit Tutorial
 
 This is a [Praat plug-in](https://www.fon.hum.uva.nl/praat/manual/plug-ins.html) that focuses on TextGrid objects. By using this tool, you can process many TextGrid files with just a few clicks. Through this tutorial, I will show you the basics.
 
