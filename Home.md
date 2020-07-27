@@ -15,11 +15,23 @@ As in the image, fill the `Folder with Sound files` field. The `.` in the `Folde
 Finally, you will see that the TextGrid files will be saved in the same directory as the audio files. If a TextGrid already exists in the directory, the plug-in will skip this file, so the plug-in wont't overwrite your existing TextGrids!
 
 ### 2. Modifying TextGrid files
+This set of commands modify/rewrite the TextGrid files stored in a directory.
+
+#### a. Inserting tiers
+Use the `Insert tier...` command to insert one or more tiers in an existing TextGrid file. Additionally, use it to rearrange your TextGrid tiers.
+
+##### Insert one or more tier
+
+Enter the name of the tiers that you want to insert in All tier names. Use blank spaces to separate between two or more tier levels. By default, this command inserts only interval tiers. To insert a point tier, copy the name of the tier twice, one in All tier names field and other in Which of these are point tiers. The tiers will be positioned at the top of the TextGrid layout by default. You can also insert a list of tiers below an existing tier. Include the name of that existing tier at the beginning of the list in All tier names. By doing so, the command will first search for the position of the existing tier. Then, it will place the other tiers just below it.
+
+##### Rearrange tiers
+
+You can also use the Insert tier command to rearrange all the existing tiers in a TextGrid. Go to All tier names and write a list of the existing tiers in the order you want to obtain. Then, run the command. If any TextGrid layout have a different order than in the tier list, it will be rearranged.
 
 ### 3. Cleaning TextGrid files
 In this section, we will see the commands below the menu `Praat > Goodies > TextGrid toolkit > Clean`. These commands are more focused in detecting "common mistakes" when working with TextGrid files. These commands along with the [modify commands](#2-modifying-textgrid-files) can save you time when dealing with one of following problems.
 
-#### Arranging TextGrid files
+#### Checking TextGrid files
 A single TextGrid file contains one or more tiers, each one has a position number and a name. Position numbers are unique, while names can be duplicated. Although this, it is good practice to keep names unique since they are a useful way to refer to a tier position by its semantic value.
 
 In general, it is good idea that all your TextGrid files for a specific analysis have the same layout – that is to say, TextGrid files must have the same tier names in the same position! This helps to keep you organized and makes some tasks easier (writing scripts for acoustic analysis, for example).
