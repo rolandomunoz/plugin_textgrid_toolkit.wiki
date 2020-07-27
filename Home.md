@@ -17,7 +17,7 @@ Finally, you will see that the TextGrid files will be saved in the same director
 ### 2. Modifying TextGrid files
 
 ### 3. Cleaning TextGrid files
-In this section, we will see the commands below the menu `Praat > Goodies > TextGrid toolkit > Clean`. These commands are more focused in detecting "common mistakes" when working with TextGrid files. These commands along with the [modify commands](#2-modifying.textgrid-files) can save you time when dealing with one of following problems.
+In this section, we will see the commands below the menu `Praat > Goodies > TextGrid toolkit > Clean`. These commands are more focused in detecting "common mistakes" when working with TextGrid files. These commands along with the [modify commands](#2-#2-modifying-textgrid-files) can save you time when dealing with one of following problems.
 
 #### Arranging TextGrid files
 A single TextGrid file contains one or more tiers, each one has a position number and a name. Position numbers are unique, while names can be duplicated. Although this, it is good practice to keep names unique since they are a useful way to refer to a tier position by its semantic value.
