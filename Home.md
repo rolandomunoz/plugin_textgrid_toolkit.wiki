@@ -4,7 +4,7 @@ This is a [Praat plug-in](https://www.fon.hum.uva.nl/praat/manual/plug-ins.html)
 
 ## Getting started
 
-The commands in the plug-in are divided in four main categories: `Create`, `Modify`, `Query` and `Clean`. When you click on any of them, a dialogue box will pop up. Although, these dialogue boxes have some advanced features for searching files within sub-folders or pair of files (audio and TextGrid) in different directories, we will not review them until the [advance feature section](##advance). For now, we will assume that your `audio` and `TextGrid` files are in the same directory.
+The commands in the plug-in are divided in four main categories: `Create`, `Modify`, `Query` and `Clean`. When you click on any of them, a dialogue box will pop up. Although, these dialogue boxes have some advanced features for searching files within sub-folders or pair of files (audio and TextGrid) in different directories, we will not review them until the [advance feature section](#advance-features). For now, we will assume that your `audio` and `TextGrid` files are in the same directory.
 
 ### 1. Creating TextGrids from many audio files
 
@@ -17,7 +17,7 @@ Finally, you will see that the TextGrid files will be saved in the same director
 ### 2. Modifying TextGrid files
 
 ### 3. Cleaning TextGrid files
-In this section, we will see the commands below the menu `Praat > Goodies > TextGrid toolkit > Clean`. These commands are more focused in detecting "common mistakes" when working with TextGrid files. These commands along with the [modify commands](#2-#2-modifying-textgrid-files) can save you time when dealing with one of following problems.
+In this section, we will see the commands below the menu `Praat > Goodies > TextGrid toolkit > Clean`. These commands are more focused in detecting "common mistakes" when working with TextGrid files. These commands along with the [modify commands](#2-modifying-textgrid-files) can save you time when dealing with one of following problems.
 
 #### Arranging TextGrid files
 A single TextGrid file contains one or more tiers, each one has a position number and a name. Position numbers are unique, while names can be duplicated. Although this, it is good practice to keep names unique since they are a useful way to refer to a tier position by its semantic value.
