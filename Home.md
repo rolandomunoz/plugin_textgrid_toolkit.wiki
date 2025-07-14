@@ -1,6 +1,6 @@
 # TextGrid Toolkit Tutorial
 
-This is a [Praat plug-in](https://www.fon.hum.uva.nl/praat/manual/plug-ins.html) that focuses on TextGrid objects. By using this tool, you can process many TextGrid files with just a few clicks. In this tutorial, I'll walk you through the basics. 
+TGToolkit is a Praat plug-in [Praat plug-in](https://www.fon.hum.uva.nl/praat/manual/plug-ins.html) that makes it easy to manage TextGrid files directly from a folder. It lets you create, edit, inspect, and query your annotations systematically using simple commands.
 
 ## Getting started
 
